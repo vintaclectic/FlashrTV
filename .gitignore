@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+modelhub-backend/node_modules/
+
+# Environment variables - IMPORTANT: Never commit these!
+.env
+modelhub-backend/.env
+*.env.local
+*.env.production
+
+# Uploads and user content
+uploads/
+modelhub-backend/uploads/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Build files
+dist/
+build/
+
+# Temp files
+*.tmp
+*.temp
+
+# Zip files
+*.zip
+
+# MongoDB data
+data/
